@@ -1,0 +1,12 @@
+Flask
+Werkzeug
+click
+itsdangerous
+Jinja2
+MarkupSafe
+numpy
+pandas
+scikit-learn
+sklearn
+scipy
+threadpoolctl
